@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Record Book (Windows)",
+      "type": "dart",
+      "request": "launch",
+      "deviceId": "windows"
+    }
+  ]
+}
